@@ -1,4 +1,4 @@
-interface book {
+export default interface book {
     title: String;
     desc: String;
     authors: String;
